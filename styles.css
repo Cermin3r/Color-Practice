@@ -1,0 +1,33 @@
+body {
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.color-box {
+    width: 100px;
+    height: 100px;
+    display: inline-block;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.color1 {
+    background-color: #ff5733;
+}
+
+.color2 {
+    background-color: rgb(50, 170, 100);
+}
+
+.color3 {
+    background-color: gold;
+}
+
+.color4 {
+    background-color: hsl(240, 100%, 50%);
+}
+
+.color5 {
+    background-color: #8e44ad;
+}
